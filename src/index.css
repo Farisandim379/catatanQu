@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Konfigurasi dark mode untuk Tailwind v4 */
+/* Dark mode akan diaktifkan dengan class 'dark' pada elemen <html> */
+@variant dark (&:where(.dark, .dark *));
+
+/* Atau gunakan cara ini jika yang di atas tidak berhasil */
+/* 
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light dark;
+  }
+}
+*/
